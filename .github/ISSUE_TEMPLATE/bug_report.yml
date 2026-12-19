@@ -1,0 +1,23 @@
+name: 🐛 Signaler un bug
+description: Signaler un comportement inattendu ou une erreur sur MushTweaks
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version de MushTweaks
+      placeholder: ex. v8.6
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description du problème
+      placeholder: Explique ce qui s'est passé et sur quel onglet...
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Rapport Diagnostic (.log)
+      description: Exporte le rapport depuis l'onglet Diagnostic et glisse-le ou colle-le ici.
