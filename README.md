@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src=".github/logo.png" alt="MushTweaks Logo" width="96" style="border-radius: 20px;" />
-
 # ⚡ MushTweaks
 
 **Optimiseur Windows 10 & 11 nouvelle génération — Latence Réseau, Réactivité HID, Stabilité 1 % Low FPS & Diagnostic PC.**
