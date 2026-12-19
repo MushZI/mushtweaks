@@ -1,0 +1,11 @@
+name: 💡 Proposer une amélioration
+description: Suggérer une nouvelle fonctionnalité ou optimisation
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ton idée
+      placeholder: Décris l'amélioration souhaitée...
+    validations:
+      required: true
