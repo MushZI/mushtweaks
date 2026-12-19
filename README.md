@@ -1,11 +1,14 @@
 <div align="center">
 
+<img src=".github/logo.png" alt="MushTweaks Logo" width="96" style="border-radius: 20px;" />
+
 # ⚡ MushTweaks
 
 **Optimiseur Windows 10 & 11 nouvelle génération — Latence Réseau, Réactivité HID, Stabilité 1 % Low FPS & Diagnostic PC.**
 
 [![Dernière Version](https://img.shields.io/github/v/release/MushZI/mushtweaks?style=for-the-badge&color=FF6B2C&label=Version)](https://github.com/MushZI/mushtweaks/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-38BDF8?style=for-the-badge&logo=windows)](https://github.com/MushZI/mushtweaks/releases/latest)
+[![Téléchargements](https://img.shields.io/github/downloads/MushZI/mushtweaks/total?style=for-the-badge&color=38BDF8&label=Téléchargements)](https://github.com/MushZI/mushtweaks/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-1E293B?style=for-the-badge&logo=windows)](https://github.com/MushZI/mushtweaks/releases/latest)
 [![Anti-Cheat Safe](https://img.shields.io/badge/Anti--Cheat-100%25%20Compatible-10B981?style=for-the-badge)](https://github.com/MushZI/mushtweaks/releases/latest)
 
 <br/>
@@ -50,6 +53,13 @@ MushTweaks est conçu pour le jeu compétitif sans aucun compromis :
 1. Télécharge [**MushTweaks.exe**](https://github.com/MushZI/mushtweaks/releases/latest/download/MushTweaks.exe).
 2. Place-le dans un dossier fixe (ex. `C:\MushTweaks\`) et lance-le.
 3. Quand une nouvelle version sort, un bouton **`⬆ MAJ`** apparaît directement en haut à droite pour te mettre à jour en 1 clic.
+
+---
+
+## 🐛 Signaler un bug ou proposer une idée
+
+- Tu as rencontré un souci ? Ouvre une [Issue Bug Report](https://github.com/MushZI/mushtweaks/issues/new/choose) en joignant le rapport `.log` exporté depuis l'onglet **Diagnostic**.
+- Consulte l'historique des versions dans [CHANGELOG.md](CHANGELOG.md) et notre politique dans [SECURITY.md](SECURITY.md).
 
 ---
 
